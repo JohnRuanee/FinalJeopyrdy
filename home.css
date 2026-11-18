@@ -1,0 +1,13 @@
+Screen {
+    background: navy;
+    padding: 3;
+}
+
+Static {
+    height: 1fr;
+    width: 1fr;
+}
+
+.but {
+    border: solid white;
+}
