@@ -1,0 +1,20 @@
+Screen {
+    background: navy;
+    border: solid thick black;
+}
+
+.question {
+    color: white;
+    height: 1fr;
+    width: 1fr;
+    content-align: center middle;
+}
+
+
+.answer-button {
+    background: navy;
+    border: double white;
+    color: white;
+    height: 1fr;
+    width: 1fr;
+}

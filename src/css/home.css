@@ -1,0 +1,30 @@
+Screen {
+    background: darkblue;
+}
+
+Static {
+    height: 1fr;
+    width: 1fr;
+}
+
+.vert {
+    padding: 3;
+}
+
+.menu-button-group {
+    padding: 1;
+}
+
+.menu-button {
+    border: double white;
+    background: navy;
+    height: 1fr;
+    width: 1fr;
+
+}
+
+
+
+.title {
+    content-align: center middle;
+}

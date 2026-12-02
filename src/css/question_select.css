@@ -1,0 +1,24 @@
+Screen {
+    background: black;
+    border: solid thick black;
+}
+
+.price-button {
+    background: navy;
+    border: solid thick black;
+    margin: 0;
+    color: orange;
+    height: 1fr;
+    width: 1fr;
+}
+
+#score {
+
+    content-align: center middle;
+    background: navy;
+    border: solid thick black;
+    color: orange;
+    height: 1fr;
+    margin: 0
+    /*padding-right: 2;*/
+}
