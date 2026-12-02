@@ -3,8 +3,8 @@ from textual.containers import Vertical
 from textual.screen import Screen
 from textual.widgets import Static, Button
 
-from normal import NormalScreen
-from endless import EndlessScreen
+from normal import *
+from endless import *
 
 
 class MainScreen(Screen):
