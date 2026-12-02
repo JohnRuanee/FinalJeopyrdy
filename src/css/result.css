@@ -1,0 +1,26 @@
+Screen {
+    background: navy;
+    border: solid thick black;
+}
+
+#final-score {
+    color: white;
+    height: 1fr;
+    width: 1fr;
+    content-align: center middle;
+    border: navy;
+}
+
+
+#menu-button {
+    background: navy;
+    border: double white;
+    color: white;
+    height: 10%;
+    width: 1fr;
+    content-align: center middle;
+}
+
+#button-format {
+    content-align: center bottom;
+}

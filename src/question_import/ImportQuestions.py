@@ -1,5 +1,6 @@
 import csv
 import random
+import time
 
 
 class Question:
@@ -32,16 +33,17 @@ class Questions:
     category_questions = {}
 
     def __init__(self):
-        with open("questions/JEOPARDY_CSV.csv", "r") as f:
+        with open("question_import/JEOPARDY_CSV.csv", "r") as f:
             count = 0
             f_count = 0
             reader = csv.reader(f)
             for row in reader:
 
-                if "<a" in row or ' Air Date' in row or 'None' in row:
-                    continue
-                if "Final" in row[2]:
-                    self.final_questions.append(Question(f_count, row[1], row[2], row[3], int(row[4][1:]), row[5], row[6]))
+                if "href" in row or ' Air Date' in row or 'None' in row:
+                    if 'final' not in row[2].lower():
+                        continue
+                if "final" in row[2].lower():
+                    self.final_questions.append(Question(f_count, row[1], row[2], row[3], 0, row[5], row[6]))
                     f_count += 1
                 else:
                     self.questions.append(Question(count, row[1], "Jeopardy!", row[3], int(row[4][1:].replace(",", '')), row[5], row[6]))
@@ -63,10 +65,12 @@ class Questions:
 
 def getQuestions():
     q = Questions()
-
     ql = []
+    i = 0
 
-    for i in range(25):
+    random.seed(time.time())
+
+    while i < 25:
         rand = random.randrange(0, q.qCount)
         nq = q.questions[rand]
         if len(q.category_questions[nq.category]) < 4:
@@ -78,6 +82,7 @@ def getQuestions():
                 i -= 1
                 continue
         ql.append(nq)
+        i+=1
 
     am = []
     for qu in ql:
@@ -90,4 +95,8 @@ def getQuestions():
                 b = 1
             al.append(q.questions[q.category_questions[qu.category][i + b]].answer)
         am.append(al)
-    return ql, am
+
+    fi = random.randrange(0, len(q.final_questions))
+    fq = q.final_questions[fi]
+
+    return ql, am, fq

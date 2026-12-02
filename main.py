@@ -1,6 +1,6 @@
 import random
 
-from questions.ImportQuestions import Questions
+from src.questions.ImportQuestions import Questions
 
 # Press the green button in the gutter to run the script.
 if __name__ == '__main__':

@@ -1,8 +1,6 @@
 Screen {
     background: black;
-    layout: grid;
-    border: solid black;
-    grid-size: 5 6;
+    border: solid thick black;
 }
 
 .price-button {
@@ -15,11 +13,12 @@ Screen {
 }
 
 #score {
-    column-span: 5;
+
     content-align: center middle;
     background: navy;
     border: solid thick black;
-    margin: 0;
     color: orange;
+    height: 1fr;
+    margin: 0
     /*padding-right: 2;*/
 }
