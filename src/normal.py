@@ -37,4 +37,4 @@ class NormalScreen(Screen):
 
         i = int(event.button.id[1:])
         self.query_one("#" + str(event.button.id), Button).disabled = True
-        self.app.push_screen(QuestionScreen(self.ql[i], self.am[i]), updateScore)
+        self.app.push_screen(QuestionScreen(self.ql[i], self.am[i], self.SCORE), updateScore)
