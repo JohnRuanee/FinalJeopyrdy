@@ -5,7 +5,7 @@ Screen {
 
 .question {
     color: white;
-    height: 1fr;
+    height: 95%;
     width: 1fr;
     content-align: center middle;
 }
@@ -17,4 +17,21 @@ Screen {
     color: white;
     height: 1fr;
     width: 1fr;
+}
+
+.top-bar {
+    color: white;
+    height: 5%
+}
+
+#cat {
+    content-align:left top;
+}
+
+#scr {
+    content-align:right top;
+}
+
+#liv {
+    content-align:center top;
 }

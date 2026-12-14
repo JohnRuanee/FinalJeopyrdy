@@ -1,9 +1,17 @@
-from textual.screen import Screen
-from textual.widgets import Static
+from question_import.ImportQuestions import getQuestions
 
+class Endless:
+    def __init__(self):
+        self.lives = None
+        self.index = None
+        self.SCORE = 0
+        self.fq = None
+        self.am = None
+        self.ql = None
+        self.getNewQuestionList()
 
-class EndlessScreen(Screen):
-    CSS_PATH = "css/endless"
+    def getNewQuestionList(self):
+        self.ql, self.am, self.fq = getQuestions()
 
-    def compose(self):
-        yield Static("hello")
+        self.index = 0
+        self.lives = 3
