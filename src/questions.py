@@ -6,10 +6,6 @@ from textual.containers import Horizontal, Vertical
 from textual.screen import Screen, ModalScreen
 from textual.widgets import Static, Input, Button
 
-import finalJeopyrdy
-from endless import Endless
-
-
 class FinalQuestionScreen(Screen):
     CSS_PATH = "css/question.css"
 
@@ -65,6 +61,7 @@ class ResultScreen(Screen):
                         s = []
                         for l in f.readlines():
                             if l != '\n':
+                                l.replace("\n", "")
                                 s.append(l.split(", "))
 
                         s.append([val, self.score])
@@ -80,6 +77,7 @@ class ResultScreen(Screen):
                         s = []
                         for l in f.readlines():
                             if l != '\n':
+                                l.replace("\n", "")
                                 s.append(l.split(", "))
 
                         s.append([val, self.score])
@@ -89,10 +87,6 @@ class ResultScreen(Screen):
                 with open("../leaderboards/endless_leaderboard.txt", "w") as f:
                     for l in s:
                         f.write(f"{l[0]}, {l[1]}\n")
-            case 'd':
-                with open("../leaderboards/daily_leaderboard.txt", "w") as f:
-                    f.write(f"{self.score}, ")
-                    f.write(time.strftime("%Y, %m, %d", time.gmtime()))
 
         self.app.pop_screen()
 

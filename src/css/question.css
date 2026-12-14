@@ -19,6 +19,12 @@ Screen {
     width: 1fr;
 }
 
+#answer {
+    background: darkblue;
+    color: white;
+    border: double white;
+}
+
 .top-bar {
     color: white;
     height: 10%
