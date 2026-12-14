@@ -155,7 +155,7 @@ class QuestionScreen(ModalScreen[int]):
             else:
                 self.app.switch_screen(ResultScreen(self.SCORE, 'e'))
         elif self.daily:
-            self.app.switch_screen(ResultScreen(self.SCORE * 2, 'd'))
+            self.app.switch_screen(ResultScreen(int(self.SCORE) * 2, 'd'))
         else:
             if event.button.id == "correct":
                 self.dismiss(self.question.price)
