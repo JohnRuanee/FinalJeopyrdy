@@ -24,3 +24,11 @@ Screen {
 #button-format {
     content-align: center bottom;
 }
+
+#name {
+    background: darkblue;
+    color: white;
+    border: double white;
+
+    content-align: center middle;
+}
